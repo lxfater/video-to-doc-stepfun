@@ -1,0 +1,43 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# ===== Node / 前端 =====
+web/node_modules/
+node_modules/
+web/dist/
+dist/
+*.log
+npm-debug.log*
+.vite/
+# 依赖锁文件由 npm install 自动生成，不入库
+package-lock.json
+web/package-lock.json
+
+# ===== 草图 / 非代码文件 =====
+*.excalidraw
+
+# ===== 任务产物 / 运行输出 =====
+jobs/
+video/
+images/
+*.mp4
+*.srt
+results.json
+steps.json
+operation_guide.md
+operation_guide.pdf
+
+# ===== 编辑器 / 系统 =====
+.idea/
+.vscode/
+.DS_Store
+
+# ===== 历史遗留 =====
+/lev8_compressed
+/Clawdbot飞书_compressed
+/doc

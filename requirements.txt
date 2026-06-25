@@ -1,0 +1,8 @@
+openai
+python-dotenv
+json-repair
+markdown
+weasyprint
+fastapi
+uvicorn[standard]
+python-multipart
